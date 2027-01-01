@@ -4,9 +4,10 @@ RNA-seq differential expression and pathway analysis of public data from **NCBI 
 
 This project investigates the transcriptomic response of human lung epithelial cells (Calu-3) to SARS-CoV-2 infection using publicly available RNA-seq data.
 
+
 ## Project Overview
 
-<image-placeholder></image-placeholder>
+![Project Summary](figures/summary.png)
 
 ## 1. Background
 
